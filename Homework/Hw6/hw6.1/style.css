@@ -1,28 +1,26 @@
 body{
-    background-color: darkcyan;
+    margin: 0;
 }
 
-.wrapper{
-    margin: 300px auto;
-    height: 40vh;
-    width: 30vw;
-    background-color: #fff;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    border-radius: 3%;
+.even-pink>ul>li:nth-child(even){
+    color: pink;
 }
-.wrapper h3{
-    background-color: #f3f3f3;
-    width: 100%;
-    height: 10vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 0;
+
+.odd-22px>ul>li:nth-child(odd){
+    font-size: 22px;
+}
+
+.after-2n4>ul>li:nth-child(2n+4)::after{
+    content: "!";
+    list-style: none;
+}
+
+.before-purple>ul>li:last-child{
+    color: purple;
+}
+
+.first-30px-red>ul>li::first-letter{
+    color: red;
     font-size: 30px;
-    font-weight: initial;
-    border-radius: 3%;
 }
