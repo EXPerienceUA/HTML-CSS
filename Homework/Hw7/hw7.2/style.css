@@ -149,4 +149,6 @@ main{
     height: 764px;
     flex-shrink: 0;
     background: #071341;
+
+    display: flex;
 }
